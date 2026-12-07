@@ -5858,3 +5858,74 @@ input:checked + .toggleSwitchSlider:before {
 #overlayDismiss:focus {
     color: var(--pg-orange3);
 }
+
+
+/* 화면 아래를 지나가는 작은 펭귄 (images/penguin/walk.png: 걷기 6장면, 장면당 100x128)
+ * 한 바퀴 80초: 왼쪽 → 오른쪽 걷기(36초), 쉬기, 돌아서 오른쪽 → 왼쪽 걷기, 쉬기 */
+#pgWalker {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    height: 70px;
+    overflow: hidden;
+    pointer-events: none;
+    /* 버튼 · 카드보다 앞에 보이게 합니다. 클릭은 그대로 뒤의 버튼으로 전달됩니다(pointer-events: none).
+       계정 메뉴(20)와 패치노트 · 스킨 창(50)보다는 뒤에 있습니다. */
+    z-index: 10;
+}
+#pgWalkerMove {
+    position: absolute;
+    /* 발바닥이 런처 맨 아래에 닿습니다. */
+    bottom: 0px;
+    left: -60px;
+    animation: pgWalkAcross 80s linear infinite;
+}
+#pgWalkerFlip {
+    animation: pgWalkTurn 80s step-end infinite;
+}
+#pgWalkerPenguin {
+    width: 50px;
+    height: 64px;
+    background: url('../images/penguin/walk.png') 0px 0px / 300px 64px no-repeat;
+    filter: drop-shadow(0px 1px 1px rgba(40, 22, 10, 0.3));
+    animation: pgWalkFrames 0.6s steps(6) infinite;
+}
+/* 6장면을 차례로 넘깁니다 (장면당 0.1초). */
+@keyframes pgWalkFrames {
+    from {
+        background-position: 0px 0px;
+    }
+    to {
+        background-position: -300px 0px;
+    }
+}
+@keyframes pgWalkAcross {
+    0% {
+        left: -60px;
+    }
+    45% {
+        left: calc(100% + 20px);
+    }
+    50% {
+        left: calc(100% + 20px);
+    }
+    95% {
+        left: -60px;
+    }
+    100% {
+        left: -60px;
+    }
+}
+/* 화면 밖에서 쉬는 동안 방향을 바꿉니다. (그림은 오른쪽을 바라봄) */
+@keyframes pgWalkTurn {
+    0% {
+        transform: scaleX(1);
+    }
+    47% {
+        transform: scaleX(-1);
+    }
+    97% {
+        transform: scaleX(1);
+    }
+}

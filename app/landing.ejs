@@ -1,6 +1,16 @@
 <div id="landingContainer" style="display: none;">
     <div id="pgStage">
 
+        <!-- 화면 아래를 지나가는 작은 펭귄 (장식용, 버튼 · 카드 앞으로 지나가지만 클릭은 막지 않음) -->
+        <div id="pgWalker" aria-hidden="true">
+            <div id="pgWalkerMove">
+                <div id="pgWalkerFlip">
+                    <!-- 걷기 6장면 스프라이트(images/penguin/walk.png)를 넘겨서 걷게 합니다. (오른쪽을 바라봄) -->
+                    <div id="pgWalkerPenguin"></div>
+                </div>
+            </div>
+        </div>
+
         <!-- 왼쪽 아래: 로고, 상태, 게임 시작, 링크 -->
         <div id="pgLeft">
             <div id="image_seal_container">
