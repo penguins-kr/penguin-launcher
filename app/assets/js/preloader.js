@@ -39,7 +39,12 @@ function onDistroLoad(data){
             ConfigManager.save()
         }
     }
-    ipcRenderer.send('distributionIndexDone', data != null)
+    const sendDone = () => ipcRenderer.send('distributionIndexDone', data != null)
+    if(document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', sendDone, { once: true })
+    } else {
+        sendDone()
+    }
 }
 
 // Ensure Distribution is downloaded and cached.
