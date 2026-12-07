@@ -1,20 +1,291 @@
 # Custom Language File for Launcher Customizer
 
 [ejs.app]
-title = "Helios Launcher"
+title = "펭귄서버"
 
 [ejs.landing]
-mediaGitHubURL = "https://github.com/dscalzi/HeliosLauncher"
+mediaGitHubURL = "https://penguinwiki.kr/"
 mediaXURL = "#"
 mediaInstagramURL = "#"
 mediaYouTubeURL = "#"
-mediaDiscordURL = "https://discord.gg/zNWUXdt"
+mediaDiscordURL = "https://discord.gg/czXxg3Atxj"
+mediaWikiURL = "https://penguinwiki.kr/"
+mediaMinelistURL = "https://minelist.kr/servers/15473-penguins.kr"
+noticeAllURL = "https://penguinwiki.kr/patch.html"
 
 [ejs.settings]
 sourceGithubLink = "https://github.com/dscalZi/HeliosLauncher"
-supportLink = "https://github.com/dscalZi/HeliosLauncher/issues"
+supportLink = "https://penguinwiki.kr/"
+navHeaderText = "설정"
+navAccount = "계정"
+navMinecraft = "마인크래프트"
+navMods = "모드"
+navJava = "자바"
+navLauncher = "런처"
+navAbout = "정보"
+navUpdates = "업데이트"
+navDone = "완료"
+tabAccountHeaderText = "계정 설정"
+tabAccountHeaderDesc = "계정을 추가하거나 관리합니다."
+microsoftAccount = "마이크로소프트"
+addMicrosoftAccount = "+ 마이크로소프트 계정 추가"
+mojangAccount = "모장"
+addMojangAccount = "+ 모장 계정 추가"
+minecraftTabHeaderText = "마인크래프트 설정"
+minecraftTabHeaderDesc = "게임 실행과 관련된 설정입니다."
+gameResolutionTitle = "게임 해상도"
+launchFullscreenTitle = "전체 화면으로 실행"
+autoConnectTitle = "게임 실행 시 서버에 자동 접속"
+launchDetachedTitle = "런처와 분리해서 게임 실행"
+launchDetachedDesc = "분리하지 않으면 런처를 닫을 때 게임도 함께 종료됩니다."
+tabModsHeaderText = "모드 설정"
+tabModsHeaderDesc = "모드를 켜거나 끕니다."
+switchServerButton = "변경"
+requiredMods = "필수 모드"
+optionalMods = "선택 모드"
+dropinMods = "직접 추가한 모드"
+addMods = "모드 추가"
+dropinRefreshNote = "(F5로 새로고침)"
+shaderpacks = "셰이더팩"
+shaderpackDesc = "셰이더를 켜거나 끕니다. 셰이더는 성능이 좋은 컴퓨터에서만 원활하게 동작합니다. 원하는 셰이더팩을 직접 추가할 수도 있습니다."
+selectShaderpack = "셰이더팩 선택"
+tabJavaHeaderText = "자바 설정"
+tabJavaHeaderDesc = "자바 실행 환경을 관리합니다. (고급)"
+memoryTitle = "메모리"
+maxRAM = "최대 메모리"
+minRAM = "최소 메모리"
+memoryDesc = "최소 3GB 이상을 권장합니다. 최소값과 최대값을 같게 설정하면 렉이 줄어들 수 있습니다."
+memoryTotalTitle = "전체"
+memoryAvailableTitle = "사용 가능"
+javaExecutableTitle = "자바 실행 파일"
+javaExecSelDialogTitle = "자바 실행 파일 선택"
+javaExecSelButtonText = "파일 선택"
+javaExecDesc = "게임을 실행하기 전에 자바 실행 파일을 확인합니다."
+javaPathDesc = "경로는 <strong>{pathSuffix}</strong>(으)로 끝나야 합니다."
+jvmOptsTitle = "추가 JVM 옵션"
+jvmOptsDesc = "게임 실행 시 JVM에 전달할 옵션입니다. <em>-Xms</em>와 <em>-Xmx</em>는 넣지 마세요."
+launcherTabHeaderText = "런처 설정"
+launcherTabHeaderDesc = "런처 자체와 관련된 설정입니다."
+allowPrereleaseTitle = "사전 출시(베타) 업데이트 받기"
+allowPrereleaseDesc = "사전 출시 버전에는 충분히 테스트되지 않은 새 기능이 포함될 수 있습니다.<br>사전 출시 버전을 사용 중이라면 항상 켜져 있습니다."
+dataDirectoryTitle = "데이터 폴더"
+selectDataDirectory = "데이터 폴더 선택"
+chooseFolder = "폴더 선택"
+dataDirectoryDesc = "모든 게임 파일과 런처가 설치한 자바는 데이터 폴더에 저장됩니다.<br>스크린샷과 월드 저장 파일은 각 서버의 인스턴스 폴더에 저장됩니다."
+aboutTabHeaderText = "정보"
+aboutTabHeaderDesc = "현재 버전 정보와 변경 사항을 확인합니다."
+aboutTitle = "{appName}"
+stableRelease = "정식 버전"
+versionText = "버전 "
+sourceGithub = "소스 (GitHub)"
+support = "문의"
+devToolsConsole = "개발자 도구"
+releaseNotes = "변경 사항"
+changelog = "업데이트 내역"
+noReleaseNotes = "변경 사항이 없습니다."
+viewReleaseNotes = "GitHub에서 변경 사항 보기"
+launcherUpdatesHeaderText = "런처 업데이트"
+launcherUpdatesHeaderDesc = "런처 업데이트를 확인하고 설치합니다."
+checkForUpdates = "업데이트 확인"
+whatsNew = "새로운 내용"
+updateReleaseNotes = "업데이트 변경 사항"
 
 [ejs.welcome]
-welcomeHeader = "WELCOME TO WESTEROSCRAFT"
-welcomeDescription = "Our mission is to recreate the universe imagined by author George RR Martin in his fantasy series, A Song of Ice and Fire.  Through the collaborative effort of thousands of community members, we have sought to create Westeros as accurately and precisely as possible within Minecraft.  The world we are creating is yours to explore.  Journey from Dorne to Castle Black, and if you aren’t afraid, beyond the Wall itself, but best not delay.  As the words of House Stark ominously warn: Winter is Coming."
-welcomeDescCTA = "You are just a few clicks away from Westeros."
+welcomeHeader = "펭귄서버에 오신 것을 환영해요!"
+welcomeDescription = "농사, 낚시, 모험을 즐기며 함께 머무는 작은 세상, PENGUIN VILLAGE. 따뜻한 펭귄 마을에서 친구들과 느긋한 하루를 보내 보세요."
+welcomeDescCTA = "몇 번의 클릭이면 펭귄 마을로 떠날 수 있어요."
+continueButton = "시작하기"
+
+[js.settings.fileSelectors]
+executables = "실행 파일"
+allFiles = "모든 파일"
+
+[js.settings.mstfLogin]
+errorTitle = "문제가 발생했습니다"
+errorMessage = "마이크로소프트 인증에 실패했습니다. 다시 시도해 주세요."
+okButton = "확인"
+
+[js.settings.mstfLogout]
+errorTitle = "문제가 발생했습니다"
+errorMessage = "마이크로소프트 로그아웃에 실패했습니다. 다시 시도해 주세요."
+okButton = "확인"
+
+[js.settings.authAccountSelect]
+selectButton = "이 계정 사용"
+selectedButton = "사용 중인 계정 &#10004;"
+
+[js.settings.authAccountLogout]
+lastAccountWarningTitle = "주의<br>마지막 남은 계정입니다"
+lastAccountWarningMessage = "런처를 사용하려면 최소 한 개의 계정에 로그인되어 있어야 합니다. 로그아웃하면 다시 로그인해야 합니다.<br><br>정말 로그아웃할까요?"
+confirmButton = "로그아웃"
+cancelButton = "취소"
+
+[js.settings.authAccountPopulate]
+username = "닉네임"
+uuid = "UUID"
+selectAccount = "이 계정 사용"
+selectedAccount = "사용 중인 계정 ✓"
+logout = "로그아웃"
+
+[js.settings.dropinMods]
+removeButton = "삭제"
+deleteFailedTitle = "모드를 삭제하지 못했습니다<br>{fullName}"
+deleteFailedMessage = "파일이 사용 중이 아닌지 확인하고 다시 시도해 주세요."
+failedToggleTitle = "직접 추가한 모드를<br>켜거나 끄지 못했습니다"
+okButton = "확인"
+
+[js.settings.serverListing]
+mainServer = "메인 서버"
+
+[js.settings.java]
+selectedJava = "선택됨: Java {version} ({vendor})"
+invalidSelection = "올바르지 않은 선택"
+requiresJava = "Java {major} x64가 필요합니다."
+availableOptions = "사용 가능한 Java {major} (HotSpot VM)"
+
+[js.settings.about]
+preReleaseTitle = "사전 출시 버전"
+stableReleaseTitle = "정식 버전"
+releaseNotesFailed = "변경 사항을 불러오지 못했습니다."
+
+[js.settings.updates]
+newReleaseTitle = "새 버전이 있습니다"
+newPreReleaseTitle = "새 사전 출시 버전이 있습니다"
+downloadingButton = "다운로드 중.."
+downloadButton = 'GitHub에서 다운로드<span style="font-size: 10px;color: gray;text-shadow: none !important;">런처를 닫고 dmg 파일을 실행해 업데이트하세요.</span>'
+latestVersionTitle = "최신 버전을 사용 중입니다"
+checkForUpdatesButton = "업데이트 확인"
+checkingForUpdatesButton = "업데이트 확인 중.."
+
+[js.settings.msftLogin]
+errorTitle = "마이크로소프트 로그인 실패"
+errorMessage = "마이크로소프트 계정을 인증하지 못했습니다. 다시 시도해 주세요."
+okButton = "확인"
+
+[ejs.loginOptions]
+loginOptionsTitle = "로그인"
+loginWithMicrosoft = "마이크로소프트로 로그인"
+loginWithMojang = "모장으로 로그인"
+cancelButton = "취소"
+
+[ejs.overlay]
+serverSelectHeader = "서버 선택"
+serverSelectConfirm = "선택"
+serverSelectCancel = "취소"
+accountSelectHeader = "계정 선택"
+accountSelectConfirm = "선택"
+accountSelectCancel = "취소"
+
+[ejs.waiting]
+waitingText = "마이크로소프트 로그인을 기다리는 중…"
+
+[js.discord]
+waiting = "게임을 기다리는 중.."
+state = "서버: {shortId}"
+
+[js.index]
+microsoftLoginTitle = "마이크로소프트 로그인"
+microsoftLogoutTitle = "마이크로소프트 로그아웃"
+
+[js.login.error]
+invalidValue = "* 올바르지 않은 값"
+requiredValue = "* 필수 항목"
+
+[js.login.error.unknown]
+title = "로그인 중 알 수 없는 오류"
+desc = "알 수 없는 오류가 발생했습니다. 자세한 내용은 콘솔(Ctrl + Shift + I)을 확인해 주세요."
+
+[js.landing.launch]
+pleaseWait = "잠시만 기다려 주세요.."
+failureTitle = "게임 실행 중 오류"
+failureText = "자세한 내용은 콘솔(Ctrl + Shift + I)을 확인해 주세요."
+okay = "확인"
+
+[js.landing.selectedAccount]
+noAccountSelected = "선택된 계정 없음"
+
+[js.landing.selectedServer]
+noSelection = "선택된 서버 없음"
+loading = "불러오는 중.."
+
+[js.landing.serverStatus]
+server = "서버"
+offline = "오프라인"
+players = "접속자"
+
+[js.landing.systemScan]
+checking = "시스템 정보를 확인하는 중.."
+noCompatibleJava = "호환되는 자바를<br>찾지 못했습니다"
+installJavaMessage = "마인크래프트를 실행하려면 64비트 Java {major}가 필요합니다. 지금 자동으로 설치할까요?"
+installJava = "자바 설치"
+installJavaManually = "직접 설치"
+javaDownloadPrepare = "자바 다운로드를 준비하는 중.."
+javaDownloadFailureTitle = "자바 다운로드 중 오류"
+javaDownloadFailureText = "자세한 내용은 콘솔(Ctrl + Shift + I)을 확인해 주세요."
+javaRequired = "게임을 실행하려면<br>자바가 필요합니다"
+javaRequiredMessage = '게임을 실행하려면 64비트 Java {major}가 설치되어 있어야 합니다.<br><br>직접 설치하는 방법은 <a href="https://github.com/dscalzi/HeliosLauncher/wiki/Java-Management#manually-installing-a-valid-version-of-java">자바 설치 안내</a>를 참고해 주세요.'
+javaRequiredDismiss = "알겠습니다"
+javaRequiredCancel = "돌아가기"
+
+[js.landing.downloadJava]
+findJdkFailure = "설치할 자바(OpenJDK)를 찾지 못했습니다."
+javaDownloadCorruptedError = "내려받은 자바 파일이 손상되었습니다. 다시 시도해 주세요."
+extractingJava = "자바 압축을 푸는 중"
+javaInstalled = "자바 설치 완료!"
+
+[js.landing.dlAsync]
+loadingServerInfo = "서버 정보를 불러오는 중.."
+fatalError = "심각한 오류"
+unableToLoadDistributionIndex = "서버 정보 파일을 불러오지 못했습니다. 자세한 내용은 콘솔(Ctrl + Shift + I)을 확인해 주세요."
+pleaseWait = "잠시만 기다려 주세요.."
+errorDuringLaunchTitle = "게임 실행 중 오류"
+seeConsoleForDetails = "자세한 내용은 콘솔(Ctrl + Shift + I)을 확인해 주세요."
+validatingFileIntegrity = "파일을 확인하는 중.."
+errorDuringFileVerificationTitle = "파일 확인 중 오류"
+downloadingFiles = "파일을 내려받는 중.."
+errorDuringFileDownloadTitle = "파일 다운로드 중 오류"
+preparingToLaunch = "실행을 준비하는 중.."
+launchingGame = "게임을 실행하는 중.."
+launchWrapperNotDownloaded = "게임 실행에 꼭 필요한 파일(LaunchWrapper)을 제대로 내려받지 못해 게임을 실행할 수 없습니다.<br><br>백신 프로그램을 잠시 끄고 다시 실행해 보세요."
+doneEnjoyServer = "완료! 즐거운 시간 보내세요!"
+checkConsoleForDetails = "자세한 내용은 콘솔(Ctrl + Shift + I)을 확인해 주세요."
+
+[js.landing.news]
+checking = "소식을 확인하는 중"
+
+[js.landing.discord]
+loading = "게임을 불러오는 중.."
+joining = "펭귄 마을로 가는 중!"
+joined = "펭귄 마을에서 노는 중!"
+
+[js.overlay]
+dismiss = "닫기"
+
+[js.uibinder.startup]
+fatalErrorTitle = "서버 정보를 불러올 수 없습니다"
+fatalErrorMessage = "서버에 연결하지 못해 서버 정보 파일을 내려받지 못했고, 저장된 파일도 없습니다.<br><br>이 파일이 있어야 런처를 시작할 수 있습니다. 인터넷 연결을 확인한 뒤 런처를 다시 실행해 주세요."
+closeButton = "닫기"
+
+[js.uibinder.validateAccount]
+failedMessageTitle = "로그인 갱신 실패"
+failedMessage = "<strong>{account}</strong> 계정의 로그인을 갱신하지 못했습니다. 다른 계정을 선택하거나 다시 로그인해 주세요."
+failedMessageSelectAnotherAccount = "<strong>{account}</strong> 계정의 로그인을 갱신하지 못했습니다. 다시 로그인해 주세요."
+loginButton = "로그인"
+selectAnotherAccountButton = "다른 계정 선택"
+
+[js.uicore.autoUpdate]
+checkingForUpdateButton = "업데이트 확인 중..."
+installNowButton = "지금 설치"
+checkForUpdatesButton = "업데이트 확인"
+
+[js.auth.microsoft.error]
+noProfileTitle = "로그인 오류:<br>마인크래프트 프로필 없음"
+noProfileDesc = '이 마이크로소프트 계정에는 아직 마인크래프트 프로필이 없습니다. 최근에 게임을 구매했거나 Xbox Game Pass로 받았다면 <a href="https://minecraft.net/">Minecraft.net</a>에서 프로필(닉네임)을 먼저 만들어 주세요.<br><br>아직 게임을 구매하지 않았다면 <a href="https://minecraft.net/">Minecraft.net</a>에서 구매할 수 있습니다.'
+noXboxAccountTitle = "로그인 오류:<br>Xbox 계정 없음"
+noXboxAccountDesc = "이 마이크로소프트 계정에 연결된 Xbox 계정이 없습니다."
+xblBannedTitle = "로그인 오류:<br>Xbox Live 이용 불가"
+xblBannedDesc = "이 마이크로소프트 계정의 국가에서는 Xbox Live를 이용할 수 없습니다."
+under18Title = "로그인 오류:<br>보호자 승인 필요"
+under18Desc = "만 18세 미만 계정은 보호자가 마이크로소프트 가족 그룹에 추가해야 합니다."
+unknownTitle = "로그인 중 알 수 없는 오류"
+unknownDesc = "알 수 없는 오류가 발생했습니다. 자세한 내용은 콘솔(Ctrl + Shift + I)을 확인해 주세요."
