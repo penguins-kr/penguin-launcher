@@ -7,7 +7,7 @@
   "license": "UNLICENSED",
   "homepage": "https://penguinwiki.kr/",
   "bugs": {
-    "url": "https://github.com/dscalzi/HeliosLauncher/issues"
+    "url": "https://github.com/penguins-kr/penguin-launcher/issues"
   },
   "private": true,
   "main": "index.js",
@@ -50,6 +50,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dscalzi/HeliosLauncher.git"
+    "url": "git+https://github.com/penguins-kr/penguin-launcher.git"
   }
 }

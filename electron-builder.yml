@@ -1,8 +1,15 @@
 appId: 'kr.penguinwiki.launcher'
 productName: 'PenguinServer Launcher'
-artifactName: '${productName}-setup-${version}.${ext}'
+artifactName: 'PenguinServer-Launcher-setup-${version}.${ext}'
 
 copyright: 'Copyright © 2026 Penguin Server. Based on Helios Launcher by Daniel Scalzi.'
+
+# 자동 업데이트: 설치된 런처가 이 저장소의 GitHub Releases에서 새 버전을 확인합니다.
+publish:
+  provider: 'github'
+  owner: 'penguins-kr'
+  repo: 'penguin-launcher'
+  releaseType: 'release'
 
 asar: true
 compression: 'maximum'
@@ -33,7 +40,7 @@ mac:
       arch:
         - 'x64'
         - 'arm64'
-  artifactName: '${productName}-setup-${version}-${arch}.${ext}'
+  artifactName: 'PenguinServer-Launcher-setup-${version}-${arch}.${ext}'
   category: 'public.app-category.games'
 
 # Linux Configuration

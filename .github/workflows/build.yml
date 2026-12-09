@@ -1,6 +1,7 @@
 name: Build
 
-on: push
+# 푸시할 때마다 자동으로 빌드 · 릴리스 초안이 만들어지지 않도록, Actions 탭에서 직접 실행할 때만 동작합니다.
+on: workflow_dispatch
 
 jobs:
   release:
