@@ -7,7 +7,9 @@ const logger = LoggerUtil.getLogger('ConfigManager')
 
 const sysRoot = process.env.APPDATA || (process.platform == 'darwin' ? process.env.HOME + '/Library/Application Support' : process.env.HOME)
 
-const dataPath = path.join(sysRoot, '.helioslauncher')
+const dataPath = path.join(sysRoot, '.penguinlauncher')
+// 0.9.0 미리보기까지 쓰던 기본 데이터 폴더. 이 경로를 그대로 쓰는 설정은 새 폴더로 옮긴다.
+const legacyDataPath = path.join(sysRoot, '.helioslauncher')
 
 const launcherDir = require('@electron/remote').app.getPath('userData')
 
@@ -148,6 +150,10 @@ exports.load = function(){
         }
         if(doValidate){
             config = validateKeySet(DEFAULT_CONFIG, config)
+            if(config.settings.launcher.dataDirectory === legacyDataPath){
+                logger.info(`Moving data directory setting from ${legacyDataPath} to ${dataPath}.`)
+                config.settings.launcher.dataDirectory = dataPath
+            }
             exports.save()
         }
     }
