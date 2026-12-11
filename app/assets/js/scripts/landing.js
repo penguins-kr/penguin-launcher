@@ -30,6 +30,7 @@ const {
 // Internal Requirements
 const DiscordWrapper          = require('./assets/js/discordwrapper')
 const ProcessBuilder          = require('./assets/js/processbuilder')
+const PenguinDefaults         = require('./assets/js/penguindefaults')
 
 // Launch Elements
 const launch_content          = document.getElementById('launch_content')
@@ -550,6 +551,9 @@ async function dlAsync(login = true) {
 
     const modLoaderData = await distributionIndexProcessor.loadModLoaderVersionJson(serv)
     const versionData = await mojangIndexProcessor.getVersionJson()
+
+    // 처음 설치한 유저에게만 펭귄서버 기본 게임 설정(options.txt, servers.dat 등)을 넣어 줍니다.
+    await PenguinDefaults.applyDefaults(path.join(ConfigManager.getInstanceDirectory(), serv.rawServer.id))
 
     if(login) {
         const authUser = ConfigManager.getSelectedAccount()
