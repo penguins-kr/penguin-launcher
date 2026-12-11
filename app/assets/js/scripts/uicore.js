@@ -105,6 +105,11 @@ function changeAllowPrerelease(val){
 }
 
 function showUpdateUI(info){
+    // 펭귄서버 런처: 메인 화면 위쪽 배너로 업데이트를 알립니다. (penguinnotice.js)
+    if(typeof showPenguinUpdateBanner === 'function'){
+        showPenguinUpdateBanner(info)
+        return
+    }
     //TODO Make this message a bit more informative `${info.version}`
     document.getElementById('image_seal_container').setAttribute('update', true)
     document.getElementById('image_seal_container').onclick = () => {

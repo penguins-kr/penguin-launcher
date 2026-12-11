@@ -5933,12 +5933,19 @@ input:checked + .toggleSwitchSlider:before {
 /* ------------------------------------------------------------------------- */
 /* 점검 · 긴급 공지 배너 (penguinnotice.js)                                    */
 /* ------------------------------------------------------------------------- */
-#pgAlert {
+#pgBanners {
     position: absolute;
     top: 12px;
     left: 28px;
     right: 296px;
     z-index: 20;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    pointer-events: none;
+}
+.pgBanner {
+    pointer-events: auto;
     display: none;
     align-items: center;
     gap: 10px;
@@ -5952,10 +5959,10 @@ input:checked + .toggleSwitchSlider:before {
     font-family: 'Gowun Dodum', sans-serif;
     animation: pgAlertIn .35s ease-out;
 }
-#pgAlert[open] { display: flex; }
-#pgAlert[data-type="info"] { border-left-color: var(--pg-orange2); }
-#pgAlert[data-type="warning"] { border-left-color: #e8b923; background: #fff4cf; }
-#pgAlert[data-type="maintenance"] { border-left-color: var(--pg-red); background: #fde6df; }
+.pgBanner[open] { display: flex; }
+.pgBanner[data-type="info"] { border-left-color: var(--pg-orange2); }
+.pgBanner[data-type="warning"] { border-left-color: #e8b923; background: #fff4cf; }
+.pgBanner[data-type="maintenance"] { border-left-color: var(--pg-red); background: #fde6df; }
 @keyframes pgAlertIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 
 .pgAlertTag {
@@ -5967,8 +5974,8 @@ input:checked + .toggleSwitchSlider:before {
     color: #fff;
     background: var(--pg-orange3);
 }
-#pgAlert[data-type="warning"] .pgAlertTag { background: #c9961a; }
-#pgAlert[data-type="maintenance"] .pgAlertTag { background: var(--pg-red); }
+.pgBanner[data-type="warning"] .pgAlertTag { background: #c9961a; }
+.pgBanner[data-type="maintenance"] .pgAlertTag { background: var(--pg-red); }
 
 .pgAlertBody {
     flex: 1;
@@ -5985,7 +5992,7 @@ input:checked + .toggleSwitchSlider:before {
 .pgAlertMsg { word-break: keep-all; }
 .pgAlertWhen { font-size: 12.5px; color: var(--pg-muted); }
 
-.pgAlertLink {
+#pgBanners .pgAlertLink {
     flex: none;
     padding: 4px 11px;
     border-radius: 9px;
@@ -5996,8 +6003,8 @@ input:checked + .toggleSwitchSlider:before {
     font-size: 13px;
     text-decoration: none;
 }
-.pgAlertLink:hover { background: #fff; }
-.pgAlertClose {
+#pgBanners .pgAlertLink:hover { background: #fff; }
+#pgBanners .pgAlertClose {
     flex: none;
     width: 24px;
     height: 24px;
@@ -6008,7 +6015,7 @@ input:checked + .toggleSwitchSlider:before {
     font-size: 13px;
     cursor: pointer;
 }
-.pgAlertClose:hover { background: rgba(107, 67, 37, .12); color: var(--pg-brown-d); }
+#pgBanners .pgAlertClose:hover { background: rgba(107, 67, 37, .12); color: var(--pg-brown-d); }
 
 /* 점검으로 게임 시작이 막힌 상태 */
 #launch_button.pgBlocked,
@@ -6019,3 +6026,16 @@ input:checked + .toggleSwitchSlider:before {
     cursor: not-allowed;
     transform: none !important;
 }
+
+/* 런처 업데이트 배너 */
+.pgBanner[data-type="update"] { border-left-color: var(--pg-green); background: #e9f7e3; }
+.pgBanner[data-type="update"] .pgAlertTag { background: #3a9f47; }
+#pgBanners .pgBanner[data-type="update"] .pgAlertLink {
+    background: linear-gradient(var(--pg-orange1), var(--pg-orange2));
+    border-color: var(--pg-orange3);
+}
+#pgBanners .pgBanner[data-type="update"] .pgAlertLink:hover { filter: brightness(1.05); }
+
+/* Helios 기본 업데이트 표시(로고 뒤 초록 원)는 쓰지 않습니다. */
+#image_seal_container[update]:before,
+#image_seal_container[update]:after { display: none; }

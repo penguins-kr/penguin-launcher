@@ -1,7 +1,8 @@
 /**
- * 펭귄서버 런처 점검 · 긴급 공지 배너.
+ * 펭귄서버 런처 위쪽 배너: 점검 · 긴급 공지, 런처 업데이트 안내.
  *
  * penguin.js 다음에 불러옵니다.
+ * 업데이트 배너는 uicore.js의 showUpdateUI가 업데이트를 다 받았을 때 showPenguinUpdateBanner로 띄웁니다.
  * R2에 올린 notice.json을 1분마다 읽어서 메인 화면 위쪽에 배너로 보여 줍니다.
  * 점검 시간 동안 게임 시작을 막을 수도 있습니다.
  *
@@ -185,3 +186,50 @@ refreshPenguinNotice()
 // 공지는 1분마다 다시 불러오고, 시작·종료 시각은 15초마다 다시 확인합니다.
 setInterval(refreshPenguinNotice, 60 * 1000)
 setInterval(renderPenguinNotice, 15 * 1000)
+
+/* -------------------------------------------------------------------------- */
+/* 런처 업데이트 배너                                                          */
+/* -------------------------------------------------------------------------- */
+
+const pgUpdate = document.getElementById('pgUpdate')
+// 닫기를 누른 버전. 런처를 다시 켜기 전까지는 같은 버전 알림을 다시 띄우지 않습니다.
+let pgUpdateDismissedVersion = null
+
+function showPenguinUpdateBanner(info) {
+    const version = info?.version != null ? String(info.version) : ''
+    if (version !== '' && version === pgUpdateDismissedVersion) {
+        return
+    }
+
+    // macOS는 자동 설치가 안 되므로 설치 파일 다운로드 페이지를 엽니다.
+    const isMacDownload = typeof info?.darwindownload === 'string'
+    const actionLabel = isMacDownload ? '다운로드' : '지금 재시작'
+    const message = isMacDownload
+        ? '새 설치 파일을 받아 설치해 주세요.'
+        : '런처를 다시 켜면 적용돼요. 그냥 꺼도 끌 때 자동으로 설치됩니다.'
+
+    pgUpdate.innerHTML = `
+        <span class="pgAlertTag">업데이트</span>
+        <div class="pgAlertBody">
+            <b class="pgAlertTitle">새 버전${version ? ` (${pgEsc(version)})` : ''}이 준비됐어요</b>
+            <span class="pgAlertMsg">${message}</span>
+        </div>
+        <button class="pgAlertLink">${actionLabel}</button>
+        <button class="pgAlertClose" title="닫기">✕</button>
+    `
+    pgUpdate.setAttribute('open', '')
+
+    pgUpdate.querySelector('.pgAlertLink').onclick = () => {
+        if (isMacDownload) {
+            shell.openExternal(info.darwindownload)
+        } else if (isDev) {
+            console.warn('[PenguinUpdate] 개발 모드에서는 업데이트를 설치할 수 없습니다.')
+        } else {
+            ipcRenderer.send('autoUpdateAction', 'installUpdateNow')
+        }
+    }
+    pgUpdate.querySelector('.pgAlertClose').onclick = () => {
+        pgUpdateDismissedVersion = version
+        pgUpdate.removeAttribute('open')
+    }
+}

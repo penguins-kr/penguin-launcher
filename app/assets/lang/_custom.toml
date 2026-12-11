@@ -4,6 +4,7 @@
 title = "펭귄서버"
 
 [ejs.landing]
+updateAvailableTooltip = "업데이트 있음"
 mediaGitHubURL = "https://penguinwiki.kr/"
 mediaXURL = "#"
 mediaInstagramURL = "#"

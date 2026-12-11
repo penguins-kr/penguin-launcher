@@ -11,8 +11,11 @@
             </div>
         </div>
 
-        <!-- 위쪽: 점검 · 긴급 공지 배너 (penguinnotice.js가 notice.json을 읽어 채웁니다) -->
-        <div id="pgAlert" role="status"></div>
+        <!-- 위쪽 배너: 점검 · 긴급 공지(notice.json), 그 아래 런처 업데이트 안내 (penguinnotice.js) -->
+        <div id="pgBanners">
+            <div id="pgAlert" class="pgBanner" role="status"></div>
+            <div id="pgUpdate" class="pgBanner" data-type="update" role="status"></div>
+        </div>
 
         <!-- 왼쪽 아래: 로고, 상태, 게임 시작, 링크 -->
         <div id="pgLeft">
