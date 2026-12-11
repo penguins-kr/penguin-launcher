@@ -131,7 +131,7 @@ function renderPenguinNotice() {
             <span class="pgAlertMsg">${pgEsc(notice.message)}</span>
             ${when ? `<span class="pgAlertWhen">${pgEsc(when)}</span>` : ''}
         </div>
-        ${notice.link ? `<a class="pgAlertLink" href="${pgEsc(notice.link)}">자세히</a>` : ''}
+        ${notice.link ? `<a class="pgAlertLink" href="${pgEsc(notice.link)}">자세히 보기</a>` : ''}
         ${blocked ? '' : '<button class="pgAlertClose" title="닫기">✕</button>'}
     `
     pgAlert.setAttribute('open', '')
@@ -203,15 +203,15 @@ function showPenguinUpdateBanner(info) {
 
     // macOS는 자동 설치가 안 되므로 설치 파일 다운로드 페이지를 엽니다.
     const isMacDownload = typeof info?.darwindownload === 'string'
-    const actionLabel = isMacDownload ? '다운로드' : '지금 재시작'
+    const actionLabel = isMacDownload ? '다운로드' : '재시작'
     const message = isMacDownload
-        ? '새 설치 파일을 받아 설치해 주세요.'
-        : '런처를 다시 켜면 적용돼요. 그냥 꺼도 끌 때 자동으로 설치됩니다.'
+        ? '새 버전이 출시되었습니다. 설치 파일을 다운로드하여 설치하시기 바랍니다.'
+        : '새 버전이 다운로드되었습니다. 재시작 시 적용되며, 런처 종료 시 자동으로 설치됩니다.'
 
     pgUpdate.innerHTML = `
         <span class="pgAlertTag">업데이트</span>
         <div class="pgAlertBody">
-            <b class="pgAlertTitle">새 버전${version ? ` (${pgEsc(version)})` : ''}이 준비됐어요</b>
+            <b class="pgAlertTitle">런처 업데이트${version ? ` v${pgEsc(version)}` : ''}</b>
             <span class="pgAlertMsg">${message}</span>
         </div>
         <button class="pgAlertLink">${actionLabel}</button>
