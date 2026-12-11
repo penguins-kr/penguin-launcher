@@ -5351,17 +5351,13 @@ input:checked + .toggleSwitchSlider:before {
 }
 
 
-/* 설정 화면 보정: 완료 버튼 위치, 필수 모드 스위치 */
+/* 설정 화면 보정: 완료 버튼 위치, 필수 모드 스위치 숨김 */
 #settingsContainer #settingsNavItemsContent {
     position: static;
 }
+/* 필수 모드는 끌 수 없으므로 스위치를 숨깁니다. (선택 모드 스위치는 그대로) */
 #settingsContainer .toggleSwitch[reqmod] {
-    filter: none;
-    opacity: 0.6;
-}
-#settingsContainer .toggleSwitch[reqmod] .toggleSwitchSlider {
-    background-color: var(--pg-orange2);
-    border-color: #b9701c;
+    display: none;
 }
 
 
